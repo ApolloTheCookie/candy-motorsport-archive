@@ -143,7 +143,17 @@ ${dropdown("2025 Constructors\u0027 Championship Standings", blocks([archive[49]
   <p>Four 2025 special-edition liveries celebrate Candy Motorsport's confectionery heritage and the cultures of each host nation. Sakura Sugar honours Japan's spring sweets, Sugar Clouds captures Miami's pastel candy skies, and Belgium's Praline Royale celebrates the Belgian praline and the classic chocolate ballotin. Sugar Rocket remains a planned United States edition.</p>
   ${[62,63,64,65].map(i => `
     <h3>${esc(archive[i].title.split(' | ').slice(1).join(' | '))}</h3>
-    ${blocks(archive[i].blocks.slice(1))}
+    ${blocks(archive[i].blocks.slice(1).filter(b => !(i===64 && b.type==='image')))}
+    ${i===64?`
+      <div class="season-livery-photo">
+        <figure class="cm01-photo">
+          <a href="assets/images/praline-royale-belgium-2025.png" target="_blank" rel="noopener noreferrer" title="View Praline Royale Belgium 2025 concept artwork">
+            <img src="assets/images/praline-royale-belgium-2025.png" alt="Candy Motorsport C40 Praline Royale metallic praline-brown Belgian Grand Prix special livery racing at Spa-Francorchamps" loading="lazy" onerror="this.closest('a').style.display='none';this.closest('figure').querySelector('.livery-upload-pending').style.display='block'">
+          </a>
+          <p class="muted livery-upload-pending" style="display:none">Praline Royale artwork awaiting upload to assets/images/praline-royale-belgium-2025.png.</p>
+          <figcaption>Praline Royale · Belgian Grand Prix 2025 · Spa-Francorchamps action concept artwork</figcaption>
+        </figure>
+      </div>`:''}
     ${i===63?`
       <div class="season-livery-photo">
         <figure class="cm01-photo">
