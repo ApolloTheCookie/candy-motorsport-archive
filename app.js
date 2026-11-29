@@ -140,7 +140,7 @@ ${dropdown("2025 Constructors\u0027 Championship Standings", blocks([archive[49]
     </figure>
   </div>
   <h3>2025 · Special Edition Collection</h3>
-  <p>Four special-edition liveries are planned for the 2025 calendar. Sakura Sugar and Sugar Clouds now have confirmed design stories; the Belgian and United States entries await their own artwork.</p>
+  <p>Four 2025 special-edition liveries celebrate Candy Motorsport's confectionery heritage and the cultures of each host nation. Sakura Sugar honours Japan's spring sweets, Sugar Clouds captures Miami's pastel candy skies, and Belgium's Praline Royale celebrates the Belgian praline and the classic chocolate ballotin. Sugar Rocket remains a planned United States edition.</p>
   ${[62,63,64,65].map(i => `
     <h3>${esc(archive[i].title.split(' | ').slice(1).join(' | '))}</h3>
     ${blocks(archive[i].blocks.slice(1))}
