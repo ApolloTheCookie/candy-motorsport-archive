@@ -91,6 +91,7 @@ else if(id==='seasons'){let season=archive.find(s=>s.title.startsWith('05'));let
   <button class="season-tab" onclick="go('season2025')">
     2025 Season
 </button>
+  <button class="season-tab" onclick="go('season2026')">2026 Season</button>
 </div></div><div class="stats">${stat('Races Logged','24')}${stat('Victories','5')}${stat('Podiums','16')}${stat('Pole positions','6')}</div>${panel("2024 · Inaugural season","<p>Candy Motorsport's first Formula One season delivered a remarkable breakthrough. Across 24 Grands Prix, the team claimed <b>five victories, six pole positions and 16 individual podiums</b>, establishing itself as a front-running contender in its debut campaign. Milestones included its first Grand Prix win in Miami and a landmark one-two finish in Monaco.</p><p>The Pink Empire ended 2024 <b>third in the Constructors' Championship with 510 points</b>, behind Ferrari (604) and Red Bull (614). Pierre Gasly secured <b>P3 in the Drivers' Championship with 287 points</b>, while Daniel Ricciardo finished <b>P5 with 223 points</b>. Their combined performances gave Candy Motorsport a strong foundation for its second season.</p><p>At the front of the field, <b>Max Verstappen retained the World Drivers' Championship</b> and <b>Red Bull retained the World Constructors' Championship</b>. Candy Motorsport closed its inaugural year with another double points finish in Abu Dhabi, completing a season defined by victories, podiums, academy opportunities and resilience.</p><p class='muted'>Final 2024 career results after 24 Grands Prix. This is a fictional F1 Manager career archive, not real-world Formula One results.</p><button class='action' onclick=\"go('s5')\">Open full 2024 season chapter</button>")}${dropdown('Race-by-Race Results',tbl(season.blocks.find(b=>b.type==='table').rows))}${dropdown('2024 Grand Prix Reports',   gpIds.map(i => {     const report = archive[i];     return `<details class="race-report">       <summary>${[   'Round 5 - Chinese Grand Prix | 21st April 2024',   'Round 6 - Miami Grand Prix | 5th May 2024',   'Round 7 - Emilia-Romagna Grand Prix | 19th May 2024',   'Round 8 - Monaco Grand Prix | 26th May 2024',   'Round 9 - Canadian Grand Prix | 9th June 2024',   'Round 10 - Spanish Grand Prix | 23rd June 2024',   'Round 11 - Austrian Grand Prix | 30th June 2024', 'Round 12 - British Grand Prix | 7th July 2024', 'Round 13 - Hungarian Grand Prix | 20th July 2024', 'Round 14 - Belgian Grand Prix | 28th July 2024', 'Round 15 - Dutch Grand Prix | 23rd August 2024', 'Round 16 - Italian Grand Prix | 1st September 2024', 'Round 17 - Azerbaijan Grand Prix | 15th September 2024', 'Round 18 - Singapore Grand Prix | 22nd September 2024', 'Round 19 - United States Grand Prix | 20th October 2024', 'Round 20 - Mexican Grand Prix | 27th October 2024', 'Round 21 - São Paulo Grand Prix | 3rd November 2024', 'Round 22 - Las Vegas Grand Prix | 23rd November 2024', 'Round 23 - Qatar Grand Prix | 1st December 2024', 'Round 24 - Abu Dhabi Grand Prix | 8th December 2024' ][gpIds.indexOf(i)]}</summary>       <div class="race-report-content">         ${blocks(report.blocks)}       </div>     </details>`;   }).join('') )}${dropdown("2024 Drivers' Championship Standings","<table><thead><tr><th>Pos</th><th>Driver</th><th>Constructor</th><th>Points</th></tr></thead><tbody><tr><td>1</td><td>Max Verstappen <span class='champion-trophy' title='2024 World Drivers&#39; Champion' aria-label='2024 World Drivers&#39; Champion'>🏆</span></td><td>Red Bull</td><td>442</td></tr><tr><td>2</td><td>Carlos Sainz</td><td>Ferrari</td><td>327</td></tr><tr><td>3</td><td>Pierre Gasly</td><td>Candy Motorsport</td><td>287</td></tr><tr><td>4</td><td>Charles Leclerc</td><td>Ferrari</td><td>277</td></tr><tr><td>5</td><td>Daniel Ricciardo</td><td>Candy Motorsport</td><td>223</td></tr><tr><td>6</td><td>Lando Norris</td><td>McLaren</td><td>189</td></tr><tr><td>7</td><td>Sergio Pérez</td><td>Red Bull</td><td>172</td></tr><tr><td>8</td><td>Oscar Piastri</td><td>McLaren</td><td>136</td></tr><tr><td>9</td><td>Lewis Hamilton</td><td>Mercedes</td><td>128</td></tr><tr><td>10</td><td>Yuki Tsunoda</td><td>RB</td><td>94</td></tr><tr><td>11</td><td>George Russell</td><td>Mercedes</td><td>48</td></tr><tr><td>12</td><td>Fernando Alonso</td><td>Aston Martin</td><td>43</td></tr><tr><td>13</td><td>Lance Stroll</td><td>Aston Martin</td><td>36</td></tr><tr><td>14</td><td>Ayumu Iwasa</td><td>RB</td><td>10</td></tr><tr><td>15</td><td>Alexander Albon</td><td>Williams</td><td>7</td></tr><tr><td>16</td><td>Valtteri Bottas</td><td>Kick Sauber</td><td>2</td></tr><tr><td>17</td><td>Esteban Ocon</td><td>Alpine</td><td>2</td></tr><tr><td>18</td><td>Nico Hülkenberg</td><td>Haas</td><td>0</td></tr><tr><td>19</td><td>Kevin Magnussen</td><td>Haas</td><td>0</td></tr><tr><td>20</td><td>Zhou Guanyu</td><td>Kick Sauber</td><td>0</td></tr><tr><td>21</td><td>Logan Sargeant</td><td>Williams</td><td>0</td></tr><tr><td>22</td><td>Victor Martins</td><td>Alpine</td><td>0</td></tr></tbody></table><p class='muted'>Final standings after the Abu Dhabi Grand Prix, 8 December 2024. Max Verstappen is officially the 2024 World Drivers' Champion. Reported Grand Prix points only; no unreported fastest-lap points added.</p>")}${dropdown("2024 Constructors' Championship Standings","<table><thead><tr><th>Pos</th><th>Constructor</th><th>Points</th></tr></thead><tbody><tr><td>1</td><td>Red Bull <span class='champion-trophy' title='2024 World Constructors&#39; Champion' aria-label='2024 World Constructors&#39; Champion'>🏆</span></td><td>614</td></tr><tr><td>2</td><td>Ferrari</td><td>604</td></tr><tr><td>3</td><td>Candy Motorsport</td><td>510</td></tr><tr><td>4</td><td>McLaren</td><td>325</td></tr><tr><td>5</td><td>Mercedes</td><td>176</td></tr><tr><td>6</td><td>RB</td><td>104</td></tr><tr><td>7</td><td>Aston Martin</td><td>80</td></tr><tr><td>8</td><td>Williams</td><td>7</td></tr><tr><td>9</td><td>Kick Sauber</td><td>2</td></tr><tr><td>10</td><td>Alpine</td><td>2</td></tr><tr><td>11</td><td>Haas</td><td>0</td></tr></tbody></table><p class='muted'>Final standings after the Abu Dhabi Grand Prix, 8 December 2024. Candy Motorsport finished P3 on 510 points, 94 behind Ferrari. Red Bull are the 2024 Constructors' Champions.</p>")}${dropdown('2024 Championship Records & Statistics',blocks(records.blocks))}${dropdown('Affiliate Driver Outings',blocks(affiliates.blocks))}${dropdown('2024 Liveries','<h3>Standard 2024 Livery | CM-01</h3>' + blocks(archive[9].blocks.slice(0,1)) + '<div class="season-livery-photo">'+standardLiveryPhoto+'</div>' + blocks(archive[9].blocks.slice(1,8)) + `
   <h3>Austin Grand Prix | American Sugar</h3>
   <p>Pink, blue and white angular stripes honour American racing heritage and the team's Illinois roots.</p>
@@ -117,6 +118,7 @@ else if(id==='seasons'){let season=archive.find(s=>s.title.startsWith('05'));let
     <div class="season-tabs">
       <button class="season-tab" onclick="go('seasons')">2024 Season</button>
       <button class="season-tab active" onclick="go('season2025')">2025 Season</button>
+      <button class="season-tab" onclick="go('season2026')">2026 Season</button>
     </div>
   </div>
   <div class="stats">${stat('Races Logged','13')}${stat('Victories','5')}${stat('Podiums','13')}${stat('Pole positions','4')}</div>
@@ -198,6 +200,43 @@ ${dropdown('2025 Driver & Team News', `
   ${dropdown('Visa & Supporting Partners · 2025', blocks(archive[66].blocks.slice(1)))}
   ${dropdown('Ferrari · Powertrain Partnership', blocks(archive[36].blocks.slice(1)))}
 `)}`;
+}
+
+else if(id==='season2026'){
+  out=`<div class="hero">
+    <div class="eyebrow">Season archive · 2026 Formula One campaign</div>
+    <h1>F1 Seasons</h1>
+    <p>Every campaign, every milestone. The Pink Empire's Formula One story.</p>
+    <div class="season-tabs">
+      <button class="season-tab" onclick="go('seasons')">2024 Season</button>
+      <button class="season-tab" onclick="go('season2025')">2025 Season</button>
+      <button class="season-tab active" onclick="go('season2026')">2026 Season</button>
+    </div>
+  </div>
+  <div class="stats">${stat('Races Logged','Pending')}${stat('Victories','Pending')}${stat('Podiums','Pending')}${stat('Pole positions','Pending')}</div>
+  ${panel('2026 · Third Formula One season','<p>The 2026 season archive is prepared for the next chapter of Candy Motorsport. Season outcomes, the race calendar, final grid, performance statistics and livery deployments will be added only when confirmed in-game.</p>')}
+  ${dropdown('2026 Driver & Team Lineup','<p>The 2026 driver and team line-up has not yet been fully confirmed in the season archive. Personnel and driver details will be entered as the 2026 season is prepared.</p>')}
+  ${dropdown('Race-by-Race Results','<p>2026 Grand Prix results will be recorded here once races are completed. The 2026 calendar and running order have not yet been verified.</p>')}
+  ${dropdown('2026 Grand Prix Reports','<p>2026 practice sessions, qualifying classifications, starting grids and race reports will appear here as in-game results are supplied.</p>')}
+  ${dropdown("2026 Drivers' Championship Standings",'<p>2026 Drivers\' Championship standings pending the start of the season.</p>')}
+  ${dropdown("2026 Constructors' Championship Standings",'<p>2026 Constructors\' Championship standings pending the start of the season.</p>')}
+  ${dropdown('2026 Championship Records & Statistics',`<h3>2026 Season Snapshot · Pending</h3>${tbl([['Metric','2026 status'],['Grands Prix completed','Pending'],['Grand Prix victories','Pending'],['Individual podiums','Pending'],['Pole positions','Pending'],['Constructors points','Pending'],['Drivers standings','Pending'],['Academy FP1 appearances','Pending']])}`)}
+  ${dropdown('Affiliate Driver Outings','<p>The 2026 affiliate FP1 programme, appearances and results are pending confirmation.</p>')}
+  ${dropdown('2026 Liveries',`
+    <h3>Standard 2026 Livery</h3>
+    <p>The 2026 standard car livery has not yet been confirmed.</p>
+    <h3>2026 · Special Edition Collection</h3>
+    <p>Four proposed candy-inspired liveries are under creative consideration: Hundreds & Thousands (Australia), Torrone Rush (Italy), Lapis After Dark (Singapore) and Neon Rock (Las Vegas). These concepts remain unapproved and have not been deployed; calendar rounds are subject to verification.</p>
+  `)}
+  ${dropdown('2026 Driver & Team News',`
+    <h3>2026 · Team & Personnel</h3>
+    <p>Confirmed 2026 developments and staff updates will be recorded here when announced.</p>
+    <h3>2026 · Junior Driver Programme</h3>
+    <p>2026 academy placements, FP1 appearances and results are pending.</p>
+    <h3>2026 · Partners & Line-up</h3>
+    <p>2026 partners and the full starting grid will be documented when confirmed.</p>
+  `)}
+  `;
 }
 
 else if(id==='champ'){
