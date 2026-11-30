@@ -182,6 +182,13 @@ ${dropdown('2025 Driver & Team News', `
   <p><strong>Team announcements and personnel news</strong> · Driver signings, contract renewals, academy updates and partnerships. Open any story below for the full report.</p>
   <h3>2026 · Looking Ahead</h3>
   <article class="panel">
+    <h3>Diego Ioverno to join Candy Motorsport as Sporting Director in 2026</h3>
+    <p>Announced in 2025: Diego Ioverno will join from Ferrari as Sporting Director for the 2026 season, with a contract through 2030. Ron Meadows remains in his 2025 sporting role.</p>
+    <a href="assets/images/diego-ioverno-sporting-director-announcement-2025.png" target="_blank" rel="noopener noreferrer" title="View Diego Ioverno 2025 announcement poster"><img src="assets/images/diego-ioverno-sporting-director-announcement-2025.png" alt="Candy Motorsport announces Diego Ioverno joining from Ferrari as Sporting Director for 2026" loading="lazy" style="display:block;max-width:440px;width:100%;height:auto;border-radius:12px;margin:12px auto" onerror="this.closest('a').style.display='none';this.closest('article').querySelector('.image-pending').style.display='block'"></a>
+    <p class="muted image-pending" style="display:none">Announcement artwork awaiting upload: assets/images/diego-ioverno-sporting-director-announcement-2025.png</p>
+    <button class="action" onclick="go('s72')">Read Diego Ioverno's full 2025 announcement</button>
+  </article>
+  <article class="panel">
     <h3>Ollie Bearman joins the Driver Academy for 2026</h3>
     <p>The British driver is confirmed as a 2026 Affiliate Driver. His FP1 commitments and contract length have not been announced.</p>
     <img src="assets/images/ollie-bearman-candy-motorsport-2026-announcement.png" alt="Candy Motorsport 2026 Ollie Bearman affiliate driver announcement" loading="lazy" style="display:block;max-width:360px;width:100%;height:auto;border-radius:12px;margin:12px auto">
