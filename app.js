@@ -194,6 +194,11 @@ ${dropdown('2025 Driver & Team News', `
     <img src="assets/images/ollie-bearman-candy-motorsport-2026-announcement.png" alt="Candy Motorsport 2026 Ollie Bearman affiliate driver announcement" loading="lazy" style="display:block;max-width:360px;width:100%;height:auto;border-radius:12px;margin:12px auto">
     <button class="action" onclick="go('s71')">Read Ollie Bearman's full announcement</button>
   </article>
+  <article class="panel">
+    <h3>Breaking News: Jean-Philippe Moulin to join Ferrari in 2026</h3>
+    <p>Candy Motorsport confirms that Affiliate Driver Jean-Philippe Moulin will depart at the end of 2025 to join Ferrari in 2026. The team thanks him for his contribution to its driver development programme.</p>
+    <button class="action" onclick="go('s73')">Read Jean-Philippe Moulin's full 2025 announcement</button>
+  </article>
   <h3>2025 · Team & Personnel</h3>
   ${dropdown('Ron Meadows · Contract Extended to 2026', '<p>Sporting Director Ron Meadows has extended his Candy Motorsport contract through 2026.</p>'+blocks(archive[70].blocks.slice(1)))}
   ${dropdown('Driver Academy · F2 and F3 Placements', blocks(archive[68].blocks.slice(1)))}
@@ -238,6 +243,7 @@ else if(id==='season2026'){
   ${dropdown('2026 Driver & Team News',`
     <h3>2026 · Team & Personnel</h3>
     <p>Diego Ioverno will take over as Sporting Director from 2026, with a contract running through 2030. This is a future appointment; Ron Meadows remains Sporting Director in 2025. Diego's overall rating has not been supplied.</p>
+    <p>Jean-Philippe Moulin will leave Candy Motorsport after 2025 to join Ferrari for 2026. His precise Ferrari role has not been announced.</p>
     <h3>2026 · Junior Driver Programme</h3>
     <p>2026 academy placements, FP1 appearances and results are pending.</p>
     <h3>2026 · Partners & Line-up</h3>
