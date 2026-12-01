@@ -204,7 +204,7 @@ ${dropdown('2025 Driver & Team News', `
   ${dropdown('Driver Academy · F2 and F3 Placements', blocks(archive[68].blocks.slice(1)))}
   ${dropdown('Hamda Al Qubaisi · Academy Arrival', blocks(archive[35].blocks.slice(1)))}
   <h3>2025 · Junior Driver Programme</h3>
-  <p>Seven of twelve planned affiliate FP1 outings are confirmed completed. Full outing results and the future schedule are available below.</p>
+  <p>Seven of twelve planned affiliate FP1 outings have confirmed results in the archive. Jean-Philippe Moulin's last allocated outing is the Dutch Grand Prix (Round 15); its result has not yet been recorded. He has no scheduled FP1 appearances after Zandvoort ahead of his move to Ferrari for 2026. Full outing results and the remaining schedule are available below.</p>
   ${dropdown('Confirmed FP1 Outings · Results', blocks(archive[69].blocks.slice(6)))}
   ${dropdown('Planned FP1 Schedule · All 24 Rounds', blocks(archive[69].blocks.slice(2,6)))}
   <h3>2025 · Partners & Line-up</h3>
