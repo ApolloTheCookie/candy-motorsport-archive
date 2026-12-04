@@ -142,10 +142,10 @@ ${dropdown("2025 Constructors\u0027 Championship Standings", blocks([archive[54]
     </figure>
   </div>
   <h3>2025 · Special Edition Collection</h3>
-  <p>Four 2025 special-edition liveries celebrate Candy Motorsport's confectionery heritage and the cultures of each host nation. Sakura Sugar honours Japan's spring sweets, Sugar Clouds captures Miami's pastel candy skies, and Belgium's Praline Royale celebrates the Belgian praline and the classic chocolate ballotin. Sugar Rocket remains a planned United States edition.</p>
+  <p>Four 2025 special-edition liveries celebrate Candy Motorsport's confectionery heritage and the cultures of each host nation. Sakura Sugar honours Japan's spring sweets, Sugar Clouds captures Miami's pastel candy skies, and Belgium's Praline Royale celebrates the Belgian praline and the classic chocolate ballotin. Sugar Rocket takes its American launch-party inspiration to Austin with an electric splash of magenta, cyan, blue and neon green.</p>
   ${[62,63,64,65].map(i => `
     <h3>${esc(archive[i].title.split(' | ').slice(1).join(' | '))}</h3>
-    ${blocks(archive[i].blocks.slice(1).filter(b => !(i===64 && b.type==='image')))}
+    ${blocks(archive[i].blocks.slice(1).filter(b => !((i===64 || i===65) && b.type==='image')))}
     ${i===64?`
       <div class="season-livery-photo">
         <figure class="cm01-photo">
@@ -156,6 +156,16 @@ ${dropdown("2025 Constructors\u0027 Championship Standings", blocks([archive[54]
           <figcaption>Praline Royale · Belgian Grand Prix 2025 · Spa-Francorchamps action concept artwork</figcaption>
         </figure>
       </div>`:''}
+    ${i===65?`
+      <div class="season-livery-photo">
+        <figure class="cm01-photo">
+          <a href="assets/images/sugar-rocket-united-states-2025.png" target="_blank" rel="noopener noreferrer" title="View Sugar Rocket United States 2025 concept artwork">
+            <img src="assets/images/sugar-rocket-united-states-2025.png" alt="Candy Motorsport C40 Sugar Rocket magenta white cyan and blue United States Grand Prix special livery at Circuit of the Americas with wheels blurred in motion" loading="lazy" onerror="this.closest('a').style.display='none';this.closest('figure').querySelector('.livery-upload-pending').style.display='block'">
+          </a>
+          <p class="muted livery-upload-pending" style="display:none">Sugar Rocket artwork awaiting upload to assets/images/sugar-rocket-united-states-2025.png.</p>
+          <figcaption>Sugar Rocket · United States Grand Prix 2025 · Circuit of the Americas action concept artwork</figcaption>
+        </figure>
+      </div>` :''}
     ${i===63?`
       <div class="season-livery-photo">
         <figure class="cm01-photo">
@@ -528,7 +538,7 @@ const description=(()=>{
     `)}
 
     ${panel('2025 · Special Edition Collection',`
-      <p>Four named special-edition liveries for the 2025 campaign. Sakura Sugar and Sugar Clouds are now revealed, while Praline Royale and Sugar Rocket remain in development.</p>
+      <p>Four named special-edition liveries for the 2025 campaign. Sakura Sugar, Sugar Clouds, Praline Royale and Sugar Rocket are featured in the 2025 special-edition collection; race-weekend use is recorded separately.</p>
       ${dropdown('Japanese Grand Prix | Sakura Sugar', `
         ${blocks(archive[62].blocks.slice(1))}
         <figure class="livery-feature">
@@ -550,7 +560,16 @@ const description=(()=>{
         </figure>
       `)}
       ${dropdown('Belgium Grand Prix | Praline Royale', blocks(archive[64].blocks))}
-      ${dropdown('United States Grand Prix | Sugar Rocket', blocks(archive[65].blocks))}
+      ${dropdown('United States Grand Prix | Sugar Rocket', `
+        ${blocks(archive[65].blocks.filter(b=>b.type!=='image'))}
+        <figure class="livery-feature">
+          <a href="assets/images/sugar-rocket-united-states-2025.png" target="_blank" rel="noopener noreferrer" title="View Sugar Rocket United States 2025 concept artwork">
+            <img src="assets/images/sugar-rocket-united-states-2025.png" alt="Candy Motorsport 2025 Sugar Rocket livery concept at Circuit of the Americas with the C40 at speed and motion-blurred wheels" loading="lazy" onerror="this.closest('a').style.display='none';this.closest('figure').querySelector('.livery-pending').style.display='block'">
+          </a>
+          <p class="livery-pending" style="display:none">Sugar Rocket concept artwork awaiting upload to assets/images/sugar-rocket-united-states-2025.png.</p>
+          <figcaption>Sugar Rocket · United States Grand Prix 2025 · COTA action concept artwork</figcaption>
+        </figure>
+      `)}
     `)}
       </div>
   `;
