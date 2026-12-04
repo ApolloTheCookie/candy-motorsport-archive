@@ -219,7 +219,7 @@ ${dropdown('2025 Driver & Team News', `
   ${dropdown('Driver Academy · F2 and F3 Placements', blocks(archive[68].blocks.slice(1)))}
   ${dropdown('Hamda Al Qubaisi · Academy Arrival', blocks(archive[35].blocks.slice(1)))}
   <h3>2025 · Junior Driver Programme</h3>
-  <p>Nine of twelve planned affiliate FP1 outings now have confirmed results. At the Italian Grand Prix, Nikola Tsolov completed his third scheduled outing with P17 in FP1 (1:26.208, cloudy), replacing Ricciardo in Car 2. Moulin and Tsolov have now completed all three of their planned appearances. Full results and the remaining schedule are available below.</p>
+  <p>Ten of twelve planned affiliate FP1 outings now have confirmed results. At the Mexican Grand Prix, Abbi Pulling completed her third scheduled outing with P16 in FP1 (1:20.409, cloudy), replacing Gasly in Car 1. Moulin, Tsolov and Pulling have each completed all three of their planned appearances. Full results and the remaining schedule are available below.</p>
   ${dropdown('Confirmed FP1 Outings · Results', blocks(archive[69].blocks.slice(6)))}
   ${dropdown('Planned FP1 Schedule · All 24 Rounds', blocks(archive[69].blocks.slice(2,6)))}
   <h3>2025 · Partners & Line-up</h3>
