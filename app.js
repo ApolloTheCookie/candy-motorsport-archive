@@ -242,7 +242,7 @@ else if(id==='season2026'){
     </div>
   </div>
   <div class="stats">${stat('Races Logged','Pending')}${stat('Victories','Pending')}${stat('Podiums','Pending')}${stat('Pole positions','Pending')}</div>
-  ${panel('2026 · Third Formula One season','<p>Candy Motorsport enters its third Formula One season with Pierre Gasly and new signing Kimi Antonelli as its race drivers. Antonelli joins from the Mercedes affiliate programme to replace Daniel Ricciardo, who departs the race seat by mutual agreement. Ferrari remains Candy Motorsport's confirmed powertrain manufacturer for 2026, continuing the partnership established at the team's 2024 debut. The 2026 race calendar, results and performance statistics are pending in-game confirmation.</p>')}
+  ${panel('2026 · Third Formula One season','<p>Candy Motorsport enters its third Formula One season with Pierre Gasly and new signing Kimi Antonelli as its race drivers. Antonelli joins from the Mercedes affiliate programme to replace Daniel Ricciardo, who departs the race seat by mutual agreement. Ferrari remains the confirmed Candy Motorsport powertrain manufacturer for 2026, continuing the partnership established at the 2024 debut of the team. The 2026 race calendar, results and performance statistics are pending in-game confirmation.</p>')}
   ${dropdown('2026 Driver & Team Lineup','<p>Candy Motorsport confirms Pierre Gasly in Car 1 and Kimi Antonelli in Car 2 for 2026. Antonelli joins from the Mercedes affiliate programme and replaces Daniel Ricciardo following mutual agreement. Diego Ioverno joins as Sporting Director, contracted through 2030. The remaining Formula One grid has not been confirmed.</p>')}
   ${panel('2026 Announcement · Ferrari Powertrain Partnership','<div class="eyebrow">OFFICIAL TEAM NEWS · 2026</div><h3>Candy Motorsport and Ferrari Continue Powertrain Partnership</h3><p>Candy Motorsport confirms that Ferrari will continue as the team’s powertrain manufacturer for the 2026 Formula One season, the third year of the partnership.</p><p>Following the team’s third-place finish in the 2025 Constructors’ Championship with <b>473 points</b>, the two organisations maintain their relationship as Formula One enters a new technical and power-unit regulation era.</p><p>The Ferrari-powered 2026 campaign will feature <b>Pierre Gasly and Kimi Antonelli</b> as Candy Motorsport’s race drivers. Antonelli succeeds Daniel Ricciardo following a mutually agreed departure.</p><p><b>A sweeter future, powered by Ferrari.</b></p><p class="muted">2026 continuation confirmed. Financial terms, technical specifications and the partnership’s duration beyond 2026 have not been announced.</p>')}
   ${dropdown('2026 Powertrain Partner · Ferrari','<p><strong>Manufacturer:</strong> Ferrari<br><strong>Status:</strong> Continuing for 2026<br><strong>Partnership began:</strong> 2024 F1 debut<br><strong>Confirmed term:</strong> 2026 season</p><p>Further contractual and supply details have not been provided.</p>')}
@@ -253,8 +253,7 @@ else if(id==='season2026'){
   ${dropdown('2026 Championship Records & Statistics',`<h3>2026 Season Snapshot · Pending</h3>${tbl([['Metric','2026 status'],['Grands Prix completed','Pending'],['Grand Prix victories','Pending'],['Individual podiums','Pending'],['Pole positions','Pending'],['Constructors points','Pending'],['Drivers standings','Pending'],['Academy FP1 appearances','Pending']])}`)}
   ${dropdown('Affiliate Driver Outings','<p>The 2026 affiliate FP1 programme, appearances and results are pending confirmation.</p>')}
   ${dropdown('2026 Liveries',`
-    <h3>Standard 2026 Livery</h3>
-    <p>The 2026 standard car livery has not yet been confirmed.</p>
+    <h3>C41 | Official 2026 Main Livery</h3><p>The 2026 C41 uses a clean white base, signature Candy pink rear bodywork and rear wing, a striking yellow nose and lower accents, and exposed black aerodynamic surfaces. The new design continues the C24 and C40 heritage in a sharper style for Pierre Gasly and Kimi Antonelli.</p><figure class="livery-feature"><a href="assets/images/c41-standard-livery-2026.png" target="_blank" rel="noopener noreferrer"><img src="assets/images/c41-standard-livery-2026.png" alt="Candy Motorsport C41 2026 main livery at Illinois home test circuit, wheels motion blurred" loading="lazy" onerror="this.closest('a').style.display='none';this.closest('figure').querySelector('.livery-pending').style.display='block'"></a><p class="livery-pending" style="display:none">C41 artwork awaiting upload to assets/images/c41-standard-livery-2026.png.</p><figcaption>C41 · Official 2026 main livery · Illinois home circuit · Concept render</figcaption></figure>
     <h3>2026 · Special Edition Collection</h3>
     <p>Four proposed candy-inspired liveries are under creative consideration: Hundreds & Thousands (Australia), Torrone Rush (Italy), Lapis After Dark (Singapore) and Neon Rock (Las Vegas). These concepts remain unapproved and have not been deployed; calendar rounds are subject to verification.</p>
   `)}
@@ -489,13 +488,22 @@ const description=(()=>{
     </div>
 
     <div class="livery-highlights">
-      <div><small>2025 identity</small><strong>C40</strong><span>Pink · White · Yellow</span></div>
-      <div><small>2024 chassis</small><strong>CM-01</strong><span>Pink · White</span></div>
-      <div><small>2024 special editions</small><strong>4 designs</strong><span>Miami · Britain · Austin · Las Vegas</span></div>
+      <div><small>2026 main livery</small><strong>C41</strong><span>White · Pink · Yellow</span></div>
+      <div><small>2025 main livery</small><strong>C40</strong><span>Pink · White · Yellow</span></div>
+      <div><small>2024 main livery</small><strong>C24</strong><span>White · Pink</span></div>
     </div>
 
     <section class="livery-section">
-      <div class="livery-heading"><div><small>2025 · CURRENT DESIGN</small><h2>C40 · Standard 2025 Livery</h2></div><span class="livery-pill">Current</span></div>
+      <div class="livery-heading"><div><small>2026 · CURRENT MAIN DESIGN</small><h2>C41 · Official 2026 Livery</h2></div><span class="livery-pill">Current</span></div>
+      <p>The C41 carries the Candy Motorsport identity into 2026 with a bright white body, bold yellow nose, vivid pink rear bodywork and wing, and black aerodynamic detailing. Building on the C24 and C40 main liveries, it introduces a cleaner, more assertive look for Gasly and Antonelli.</p>
+      <figure class="livery-feature">
+        <a href="assets/images/c41-standard-livery-2026.png" target="_blank" rel="noopener noreferrer"><img src="assets/images/c41-standard-livery-2026.png" alt="C41 Candy Motorsport 2026 main livery in motion on Illinois home circuit" loading="lazy" onerror="this.closest('a').style.display='none';this.closest('figure').querySelector('.livery-pending').style.display='block'"></a>
+        <p class="livery-pending" style="display:none">C41 artwork awaiting upload to assets/images/c41-standard-livery-2026.png.</p>
+        <figcaption>C41 · 2026 main livery · Illinois home circuit · Concept artwork</figcaption>
+      </figure>
+    </section>
+    <section class="livery-section">
+      <div class="livery-heading"><div><small>2025 · HERITAGE</small><h2>C40 · Standard 2025 Livery</h2></div><span class="livery-pill muted-pill">Archive</span></div>
       <p>The C40 identity combines signature pink and white bodywork with yellow wings and the new anniversary branding.</p>
       <figure class="livery-feature">
         <a href="assets/images/c40-standard-livery-2025.png" target="_blank" rel="noopener noreferrer"><img src="assets/images/c40-standard-livery-2025.png" alt="Candy Motorsport C40 2025 standard livery at Illinois test circuit, photorealistic concept" loading="lazy" onerror="this.closest('a').style.display='none';this.closest('figure').querySelector('.livery-pending').style.display='block'"></a>
@@ -504,7 +512,7 @@ const description=(()=>{
       </figure>
     </section>
     <section class="livery-section">
-      <div class="livery-heading"><div><small>2024 · HERITAGE</small><h2>CM-01 · Standard 2024 Livery</h2></div><span class="livery-pill muted-pill">Archive</span></div>
+      <div class="livery-heading"><div><small>2024 · HERITAGE</small><h2>C24 · Standard 2024 Livery</h2></div><span class="livery-pill muted-pill">Archive</span></div>
       ${standardLiveryPhoto}
       <p>White bodywork, sweeping electric-pink graphics and exposed black aerodynamics established the team's inaugural Formula One identity.</p>
     </section>
