@@ -111,7 +111,7 @@ else if(id==='seasons'){let season=archive.find(s=>s.title.startsWith('05'));let
   `).join('')
 )}`}
   else if(id==='season2025'){
-  const completed2025Races=archive.filter(chapter=>/^\\d+\\s+Round \\d+ - .* Grand Prix \\| .* 2025$/.test(chapter.title)).filter(chapter=>chapter.blocks.some(block=>block.type==='table'&&block.rows?.[0]?.[0]==='Session'&&block.rows.some(row=>row[0]==='Race'&&row[1]!=='Pending'&&row[2]!=='Pending'))).length;
+  const completed2025Races=archive.filter(chapter=>/^\d+\s+Round \d+ - .* Grand Prix \| .* 2025$/.test(chapter.title)).filter(chapter=>chapter.blocks.some(block=>block.type==='table'&&block.rows?.[0]?.[0]==='Session'&&block.rows.some(row=>row[0]==='Race'&&row[1]!=='Pending'&&row[2]!=='Pending'))).length;
   out=`<div class="hero">
     <div class="eyebrow">Season archive · 2025 Formula One campaign</div>
     <h1>F1 Seasons</h1>
