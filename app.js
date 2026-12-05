@@ -243,7 +243,7 @@ else if(id==='season2026'){
   </div>
   <div class="stats">${stat('Races Logged','Pending')}${stat('Victories','Pending')}${stat('Podiums','Pending')}${stat('Pole positions','Pending')}</div>
   ${panel('2026 · Third Formula One season','<p>The 2026 season archive is prepared for the next chapter of Candy Motorsport. Season outcomes, the race calendar, final grid, performance statistics and livery deployments will be added only when confirmed in-game.</p>')}
-  ${dropdown('2026 Driver & Team Lineup','<p>The 2026 starting grid has not yet been fully confirmed. Diego Ioverno is confirmed as incoming Sporting Director, contracted through 2030. Other personnel and driver details will be recorded when confirmed in-game.</p>')}
+  ${dropdown('2026 Driver & Team Lineup','<p>The Candy Motorsport's 2026 race drivers are confirmed: Pierre Gasly in Car 1 and Kimi Antonelli in Car 2. Antonelli joins from the Mercedes affiliate programme and replaces Daniel Ricciardo following mutual agreement. Diego Ioverno joins as Sporting Director, contracted through 2030. Other teams' driver line-ups remain unconfirmed.</p>')}
   ${dropdown('Race-by-Race Results','<p>2026 Grand Prix results will be recorded here once races are completed. The 2026 calendar and running order have not yet been verified.</p>')}
   ${dropdown('2026 Grand Prix Reports','<p>2026 practice sessions, qualifying classifications, starting grids and race reports will appear here as in-game results are supplied.</p>')}
   ${dropdown("2026 Drivers' Championship Standings",'<p>2026 Drivers\' Championship standings pending the start of the season.</p>')}
