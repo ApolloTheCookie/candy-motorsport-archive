@@ -243,7 +243,7 @@ else if(id==='season2026'){
   </div>
   <div class="stats">${stat('Races Logged',String(archive.filter(chapter=>/^\d+\s+Round \d+ - .* Grand Prix \| .* 2026$/.test(chapter.title)).filter(chapter=>chapter.blocks.some(block=>block.type==='table'&&block.rows?.[0]?.[0]==='Session'&&block.rows.some(row=>row[0]==='Race'&&row[1]!=='Pending'&&row[2]!=='Pending'))).length))}${stat('Victories','Pending')}${stat('Podiums','Pending')}${stat('Pole positions','Pending')}</div>
   ${panel('2026 · Third Formula One season','<p>Candy Motorsport enters its third Formula One season with Pierre Gasly and new signing Kimi Antonelli as its race drivers. Antonelli joins from the Mercedes affiliate programme to replace Daniel Ricciardo, who departs the race seat by mutual agreement. Ferrari remains the confirmed Candy Motorsport powertrain manufacturer for 2026, continuing the partnership established at the 2024 debut of the team. The 24-round 2026 calendar has been confirmed and all dated Grand Prix report tabs are prepared. Race results and performance statistics will be recorded as the season progresses.</p>')}
-  ${dropdown('2026 Driver & Team Lineup','<p>Candy Motorsport confirms Pierre Gasly in Car 1 and Kimi Antonelli in Car 2 for 2026. Antonelli joins from the Mercedes affiliate programme and replaces Daniel Ricciardo following mutual agreement. Diego Ioverno joins as Sporting Director, contracted through 2030. The remaining Formula One grid has not been confirmed.</p>')}
+  ${dropdown('2026 Driver & Team Lineup', '<p>Confirmed 2026 grid: 11 constructors and 22 drivers. Candy Motorsports fields Pierre Gasly and Kimi Antonelli; Diego Ioverno serves as Sporting Director.</p>' + blocks(archive[102].blocks.slice(2,3)))}
   ${dropdown('Race-by-Race Results','<p>The 2026 calendar contains 24 confirmed rounds from Bahrain on 28 February to Abu Dhabi on 6 December. Race results and points will be entered as they are reported; no races have been completed in the archive.</p>')}
   ${dropdown('2026 Grand Prix Reports', archive.filter(chapter => /^\d+\s+Round \d+ - .* Grand Prix \| .* 2026$/.test(chapter.title)).map(chapter => `<details class="race-report"><summary>${esc(chapter.title.replace(/^\d+\s+/, ''))}</summary><div class="race-report-content">${blocks(chapter.blocks)}</div></details>`).join(''))}
   ${dropdown("2026 Drivers' Championship Standings",'<p>2026 Drivers\' Championship standings pending the start of the season.</p>')}
@@ -277,7 +277,7 @@ else if(id==='season2026'){
     <h3>2026 · Junior Driver Programme</h3>
     <p>2026 academy placements, FP1 appearances and results are pending.</p>
     <h3>2026 · Partners & Line-up</h3>
-    <p>Candy Motorsport's 2026 race drivers are Pierre Gasly (Car 1) and Kimi Antonelli (Car 2). Other constructors' line-ups and 2026 partners will be documented when confirmed.</p>
+    <p>The full 2026 Formula One grid has been confirmed: 11 constructors and 22 drivers. Candy Motorsports fields Pierre Gasly (Car 1) and Kimi Antonelli (Car 2). Red Bull pairs Max Verstappen with George Russell; Mercedes pairs Fernando Alonso with Liam Lawson. Racing Bulls and Audi are the confirmed 2026 team names previously represented as RB and Kick Sauber. See the 2026 Driver &amp; Team Lineup tab for the complete grid.</p>
   `)}
   `;
 }
